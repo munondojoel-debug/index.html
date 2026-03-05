@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>First Choice Private School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#004aad,#00c6ff);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(0,0,0,0.2);
+backdrop-filter:blur(10px);
+}
+
+nav h1{
+font-size:24px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:yellow;
+}
+
+/* HERO */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+animation:fadeIn 2s;
+}
+
+.hero h2{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+max-width:600px;
+}
+
+button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#004aad;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* SECTIONS */
+
+section{
+padding:60px 10%;
+text-align:center;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+border-radius:20px;
+padding:25px;
+width:280px;
+transition:0.4s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* CONTACT */
+
+.contact{
+font-size:20px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.3);
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h1>First Choice</h1>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#ai">AI & Robotics</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h2>First Choice Private School</h2>
+
+<p>
+Empowering students with knowledge, innovation and future technology
+through quality education and modern learning.
+</p>
+
+<button>Learn More</button>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Our School</h2>
+
+<br>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+
+<h3>Quality Education</h3>
+
+<p>
+We provide high quality education that helps students succeed academically.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+
+<h3>Great Learning Environment</h3>
+
+<p>
+Our school creates a safe and supportive environment for students.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754">
+
+<h3>Dedicated Teachers</h3>
+
+<p>
+Our experienced teachers help students reach their full potential.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- AI SECTION -->
+
+<section id="ai">
+
+<h2>AI & Robotics Program</h2>
+
+<br>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1581090700227-1e8b2c5c2d1c">
+
+<h3>Artificial Intelligence</h3>
+
+<p>
+Students learn the basics of artificial intelligence and technology.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1581091870627-3a9f4c6e7d2b">
+
+<h3>Robotics</h3>
+
+<p>
+Robotics helps students develop creativity, problem solving and coding skills.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+
+<h3>Future Skills</h3>
+
+<p>
+Technology education prepares students for careers of the future.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<br>
+
+<p class="contact">
+📞 Phone: +263 0774778902
+</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 First Choice Private School | AI & Robotics Project</p>
+
+</footer>
+
+
+</body>
+
+  </html>
